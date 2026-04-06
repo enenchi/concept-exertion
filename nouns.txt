@@ -1,0 +1,46 @@
+fire
+frost
+electricity
+acid
+element
+descent
+desire
+problem
+mind
+increase
+shape
+meal
+solid
+view
+smell
+sound
+nature (as in plants)
+poison
+communication
+property (as in own)
+life
+death
+rage
+gamble
+sleep
+summon
+knowledge
+sky
+water
+air
+will
+item
+reflection
+appeal
+piece
+sum
+source
+recovery
+current (as in stream)
+spell
+threshold (physical)
+pair
+extent
+magnet
+area
+instinct
